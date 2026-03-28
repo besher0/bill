@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+apps/backend/prisma/dev.db
+apps/backend/prisma/dev.db-journal
